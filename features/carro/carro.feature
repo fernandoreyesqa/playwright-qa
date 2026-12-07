@@ -1,5 +1,5 @@
 # language: es
-
+@carro
 Característica: Carrito de compras - SauceDemo
   Como usuario autenticado en SauceDemo
   Quiero gestionar los productos en mi carrito de compras
