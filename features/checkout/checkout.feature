@@ -1,5 +1,5 @@
 # language: es
-
+@checkout
 Característica: Checkout - SauceDemo
   Como usuario autenticado en SauceDemo
   Quiero gestionar los productos en mi carrito de compras
