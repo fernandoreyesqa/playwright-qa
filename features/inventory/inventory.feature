@@ -1,6 +1,6 @@
 # language: es
 
-@invetario
+@inventario
 Característica: Inventory casos de pruebas
 
     Antecedentes:
