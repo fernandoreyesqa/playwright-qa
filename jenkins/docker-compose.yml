@@ -1,0 +1,16 @@
+services:
+  jenkins:
+    build: .
+    container_name: jenkins
+    user: root            # uso local: permite acceder al socket de Docker
+    ports:
+      - "9090:8080"
+    environment:
+      - TZ=America/Santiago
+      - JAVA_OPTS=-Duser.timezone=America/Santiago
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  jenkins_home:
